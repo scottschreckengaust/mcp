@@ -14,5 +14,5 @@
 
 """awslabs.cloudtrail-mcp-server"""
 
-__version__ = '0.1.2'
+__version__ = '0.1.3'
 MCP_SERVER_VERSION = __version__

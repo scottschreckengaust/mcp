@@ -14,5 +14,5 @@
 
 """awslabs.cloudwatch-mcp-server"""
 
-__version__ = '0.3.2'
+__version__ = '0.3.3'
 MCP_SERVER_VERSION = __version__
